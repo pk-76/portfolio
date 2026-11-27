@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Pawan Kumar – WordPress, WooCommerce & Shopify Developer | Fixed-Price Projects</title>
+<meta name="description" content="Freelance WordPress, WooCommerce, Shopify and Laravel developer. Website speed fixes, checkout and payment fixes, and new online stores at fixed prices in USD. Remote, working with clients in the US, UK, Canada and Australia.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef2f7;--card:#fff;--ink:#14213d;--mute:#56627d;--line:#d5dce8;--blue:#2f5bea;--teal:#0e8f7e;--tint:#e3ebff}
+html{scroll-behavior:smooth;overflow-x:hidden}
+*{box-sizing:border-box}
+body{margin:0;overflow-x:hidden;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color:var(--ink);font:400 17px/1.6 "Source Sans 3",system-ui,sans-serif;background:radial-gradient(1200px 600px at 85% -10%,#dfe7ff 0,transparent 60%),radial-gradient(900px 500px at -10% 110%,#d6f3ee 0,transparent 55%),var(--bg);background-attachment:fixed}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.15}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.wrap{display:grid;grid-template-columns:300px 1fr;max-width:1100px;margin:0 auto;gap:56px;padding:0 24px}
+main,aside{min-width:0}
+aside{position:sticky;top:0;align-self:start;padding:56px 0;height:100vh;display:flex;flex-direction:column}
+.mono{width:64px;height:64px;border-radius:18px;color:#fff;display:grid;place-items:center;font:700 1.5rem Sora,sans-serif;margin-bottom:22px;background:linear-gradient(135deg,#2f5bea,#0e8f7e,#2f5bea);background-size:200% 200%;animation:grad 6s ease infinite,wob 6s ease-in-out infinite;box-shadow:0 10px 24px rgba(47,91,234,.35)}
+h1{font-size:2.3rem;letter-spacing:-.02em;background:linear-gradient(90deg,#14213d,#2f5bea 60%,#0e8f7e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{color:var(--teal);font-weight:600;margin:8px 0 0}
+.role .rot{display:inline-block;color:var(--blue);animation:fadeup .5s ease}
+.short{color:var(--mute);margin:16px 0 0}
+.avail{display:inline-flex;align-items:center;gap:8px;margin-top:14px;background:#e3f7ec;color:#13734a;border:1px solid #bfe9d1;border-radius:999px;padding:4px 12px;font-weight:600;font-size:.9rem;text-decoration:none;align-self:flex-start}
+.avail i{width:8px;height:8px;border-radius:50%;background:#1f9d55;position:relative}
+.avail i::after{content:"";position:absolute;inset:0;border-radius:50%;background:#1f9d55;animation:ping 1.6s ease-out infinite}
+nav{margin-top:28px;display:flex;flex-direction:column;gap:2px}
+nav a{color:var(--mute);text-decoration:none;padding:6px 0 6px 14px;border-left:2px solid var(--line);font-weight:600;transition:color .2s,border-color .2s,padding-left .2s}
+nav a:hover,nav a.on{color:var(--ink);border-color:var(--blue);padding-left:20px}
+.side-c{margin-top:auto;font-size:.95rem;color:var(--mute)}
+.side-c a{color:var(--mute)}
+main{padding:56px 0 90px}
+section{margin-bottom:60px}
+h2{font-size:1.6rem;margin-bottom:8px;position:relative;padding-left:16px}
+h2::before{content:"";position:absolute;left:0;top:.15em;bottom:.15em;width:5px;border-radius:4px;background:linear-gradient(var(--blue),var(--teal))}
+.sub{color:var(--mute);margin:0 0 22px;max-width:62ch}
+.sub strong{color:var(--ink)}
+.intro{font-size:1.45rem;line-height:1.5;max-width:30em;margin-top:0}
+.intro b{background:linear-gradient(transparent 62%,#c9d7ff 62%);font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px;max-width:560px}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.stats strong{display:block;font:700 1.7rem Sora,sans-serif;color:var(--blue)}
+.stats span{color:var(--mute);font-size:.9rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+button,.btn{font:600 .95rem "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 14px;cursor:pointer;text-decoration:none;display:inline-block;transition:transform .15s,box-shadow .2s,background .2s}
+.btn:hover,button:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(20,33,61,.15)}
+button[aria-selected="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills span{background:var(--tint);color:#1c3aa8;border-radius:8px;padding:4px 12px;font-weight:600;font-size:.95rem;animation:pop .35s ease backwards}
+.cols{display:flex;align-items:flex-end;gap:12px;height:170px;margin-bottom:18px}
+.col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:100%;background:none;border:0;padding:0;font-size:.82rem;text-align:center;color:var(--mute)}
+.col:hover{box-shadow:none}
+.col .b{width:100%;max-width:64px;background:var(--line);border-radius:8px 8px 0 0;height:0;transition:height .5s,background .2s}
+.col[aria-pressed="true"] .b{background:var(--blue)}
+.col[aria-pressed="true"]{color:var(--ink);font-weight:600}
+.col strong{color:var(--ink);font-family:Sora,sans-serif}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;transition:box-shadow .25s,border-color .25s}
+details:hover{border-color:#b8c6f5;box-shadow:0 8px 20px rgba(20,33,61,.08)}
+details[hidden]{display:none}
+summary{cursor:pointer;padding:16px 20px;font:600 1.1rem Sora,sans-serif;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary small{font:400 .9rem "Source Sans 3",sans-serif;color:var(--mute);margin-left:auto;align-self:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--blue);font-size:1.4rem;line-height:1}
+details[open] summary::after{content:"–"}
+.dbody{padding:0 20px 18px}
+.dbody .r{color:var(--mute);margin:0 0 8px}
+.dbody ul{margin:0 0 10px;padding-left:20px}
+.feat,.svc,.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:14px}
+.feat .card{padding:18px}
+.feat h3{font-size:1rem;margin-bottom:6px}
+.feat h3::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:linear-gradient(135deg,var(--blue),var(--teal));margin-right:8px;transform:rotate(45deg)}
+.feat p,.svc p,.steps p{margin:0;color:var(--mute);font-size:.96rem}
+.card{transition:transform .25s ease,box-shadow .25s ease,border-color .25s}
+.feat .card:hover,.svc .card:hover{transform:translateY(-6px);box-shadow:0 16px 32px rgba(20,33,61,.12);border-color:#b8c6f5}
+.steps .card{padding:18px}
+.steps .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--tint);color:#1c3aa8;font:700 .95rem Sora,sans-serif;margin-bottom:10px}
+.steps h3{font-size:1rem;margin-bottom:6px}
+.svc .card{display:flex;flex-direction:column;gap:8px;padding:20px;position:relative;overflow:hidden}
+.svc .card::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--blue),var(--teal));transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.svc .card:hover::before{transform:scaleX(1)}
+.svc h3{font-size:1.05rem}
+.svc ul{margin:0;padding-left:18px;color:var(--mute);font-size:.93rem}
+.svc .btn{align-self:flex-start;margin-top:auto}
+.svc .pop{border:2px solid var(--blue);box-shadow:0 14px 30px rgba(47,91,234,.18)}
+.price{font:700 1.15rem Sora,sans-serif;color:var(--ink)}
+.price small{font:400 .85rem "Source Sans 3",sans-serif;color:var(--mute);margin-right:2px}
+.badge{align-self:flex-start;margin-bottom:-2px;background:linear-gradient(90deg,var(--blue),var(--teal));color:#fff;font-size:.78rem;font-weight:700;padding:3px 10px;border-radius:999px}
+.tag{align-self:flex-start;background:var(--tint);color:#1c3aa8;border-radius:6px;padding:2px 8px;font-size:.8rem;font-weight:600}
+.grp{font-size:1.1rem;margin:26px 0 12px;color:var(--ink)}
+.sub+.grp{margin-top:0}
+.note{margin:16px 0 0;color:var(--mute);font-size:.95rem}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;color:var(--mute);font-size:.95rem}
+.trust span::before{content:"✓ ";color:var(--teal);font-weight:700}
+.cta{color:#fff;border-radius:18px;padding:34px;background:linear-gradient(135deg,#14213d,#1f3478 55%,#0e5f57);background-size:200% 200%;animation:grad 12s ease infinite;position:relative;overflow:hidden}
+.cta::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.06);right:-60px;top:-80px;pointer-events:none}
+.cta h2{font-size:2rem;padding-left:0}.cta h2::before{display:none}
+.cta .sub{color:#b9c4de}
+.row{display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:1}
+.cta .btn,.cta button{background:transparent;color:#fff;border-color:#5b6a8f}
+.cta .btn.main{background:#fff;color:var(--ink);border-color:#fff}
+.cta .btn.wa{background:#25d366;color:#0b2e17;border-color:#25d366}
+.wa{background:#1f9d55;color:#fff;border-color:#1f9d55}
+#msg{margin-top:12px;min-height:1.5em;color:#b9c4de}
+.float{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:10;display:flex;align-items:center;gap:8px;background:var(--blue);color:#fff;text-decoration:none;font:600 1rem "Source Sans 3",sans-serif;padding:12px 18px;border-radius:999px;box-shadow:0 6px 20px rgba(20,33,61,.25)}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;z-index:20;background:linear-gradient(90deg,var(--blue),var(--teal))}
+.blob{position:fixed;z-index:-1;border-radius:50%;filter:blur(60px);opacity:.45;pointer-events:none}
+.blob.a{width:380px;height:380px;background:#a9bdff;top:-80px;right:-60px;animation:float 18s ease-in-out infinite}
+.blob.b{width:320px;height:320px;background:#9fe3d6;bottom:-80px;left:-60px;animation:float 22s ease-in-out infinite reverse}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(-40px,40px) scale(1.08)}}
+@keyframes grad{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
+@keyframes wob{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(4deg) translateY(-3px)}}
+@keyframes ping{to{transform:scale(2.8);opacity:0}}
+@keyframes fadeup{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}
+@media(max-width:860px){
+ .wrap{grid-template-columns:minmax(0,1fr);gap:0}
+ aside{position:static;height:auto;padding:40px 0 8px}
+ nav{flex-direction:row;flex-wrap:wrap;gap:6px}
+ nav a{border:1px solid var(--line);border-radius:999px;padding:4px 14px;background:var(--card)}
+ nav a:hover,nav a.on{padding-left:14px}
+ .side-c{display:none}
+ main{padding-top:24px}
+ .stats strong{font-size:1.35rem}
+}
+@media(max-width:520px){.float span{display:none}.float{padding:14px}}
+@media print{.float{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="bar" aria-hidden="true"></div><div class="blob a" aria-hidden="true"></div><div class="blob b" aria-hidden="true"></div>
+<div class="wrap">
+<aside>
+  <div class="mono" aria-hidden="true">PK</div>
+  <h1>Pawan Kumar</h1>
+  <p class="role">WordPress, WooCommerce and Shopify developer</p>
+  <a class="avail" href="#contact"><i></i>Taking new projects for December</a>
+  <p class="short">I fix slow sites and broken checkouts, and build online stores that sell. Remote, working with clients worldwide.</p>
+  <nav aria-label="Sections"><a href="#about">About</a><a href="#services">Services & pricing</a><a href="#sites">Work</a><a href="#process">How it works</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  <div class="side-c"><a href="mailto:kumrpawan999@gmail.com">kumrpawan999@gmail.com</a><br>Replies within 24 hours</div>
+</aside>
+<main>
+<section id="about">
+  <p class="intro">Is your store slow, or are customers giving up at checkout? I <b>fix WordPress, WooCommerce and Shopify sites fast</b>, and I build new online stores that are ready to take orders from day one.</p>
+  <div class="stats"><div><strong data-n="5">5</strong><span>Live stores and sites</span></div><div><strong>24h</strong><span>Reply time</span></div><div><strong>1–3</strong><span>Days for most fixes</span></div></div>
+  <p class="sub" style="margin-top:16px">I'm a full-stack web developer who works on live e-commerce stores every day: payments, checkout, product variants, Google Shopping feeds and server performance. <strong>You get a fixed price in writing before I start, and for fixes you pay only once it's working.</strong> I work remotely and plan my hours around US and UK mornings, so we can talk live when you need to.</p>
+  <div class="trust"><span>Fixed price in USD</span><span>Pay via PayPal, Wise or bank transfer</span><span>Your code and logins stay yours</span><span>Free support after launch</span></div>
+</section>
+
+<section id="services">
+  <h2>Services and pricing</h2>
+  <p class="sub">Clear scope, clear price. Not sure which one you need? Send me your site's link and I'll tell you for free.</p>
+  <h3 class="grp">Fixes and improvements</h3>
+  <div class="svc" id="svc"></div>
+  <h3 class="grp">New websites and stores</h3>
+  <div class="svc" id="svc-new"></div>
+  <p class="note">Prices are starting points for a typical site, in US dollars. You always get a fixed quote before any work begins. Domain, hosting, premium themes or plugins, and Shopify's monthly plan are paid by you directly, so you own them.</p>
+</section>
+
+<section id="sites">
+  <h2>Live work</h2>
+  <p class="sub">Stores and company sites I've built or run, live right now. Select a column to filter by type of work.</p>
+  <div class="cols" id="cols" role="group" aria-label="Filter projects by type of work"></div>
+  <div id="list"></div>
+</section>
+
+<section id="process">
+  <h2>How it works</h2>
+  <p class="sub">Working with a remote developer should feel simple. Here's what to expect.</p>
+  <div class="steps">
+    <div class="card"><span class="n">1</span><h3>Tell me what's wrong</h3><p>Email me your site's link and the problem, or what you want built. A short video call is fine too.</p></div>
+    <div class="card"><span class="n">2</span><h3>Get a fixed quote</h3><p>Within 24 hours you get the price, the timeline and exactly what's included, in writing.</p></div>
+    <div class="card"><span class="n">3</span><h3>I do the work</h3><p>I work on a staging copy when possible, so your live site keeps selling. You get updates as I go.</p></div>
+    <div class="card"><span class="n">4</span><h3>Pay and launch</h3><p>Fixes: pay after it works. New builds: 50% to start, 50% at launch. Free support afterward.</p></div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>What I work with</h2>
+  <div class="card" style="margin-bottom:14px">
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="pills" id="pills" role="tabpanel" aria-live="polite"></div>
+  </div>
+  <div class="feat">
+    <div class="card"><h3>WooCommerce in depth</h3><p>Custom checkout fields, payment options, shipping rules, deposits, product builders and variant systems.</p></div>
+    <div class="card"><h3>Speed and server issues</h3><p>High CPU, bot traffic, PHP-FPM and Nginx tuning, bloated autoloaded options and slow database queries.</p></div>
+    <div class="card"><h3>Google Shopping and tracking</h3><p>Merchant Center feeds and disapprovals, Google Analytics, conversion tracking and Search Console.</p></div>
+    <div class="card"><h3>Custom Laravel builds</h3><p>Admin panels, APIs, product and stock management, search, and an AI shopping assistant built into a live store.</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="cta">
+    <h2>Let's fix your site</h2>
+    <p class="sub">Send your website link and a line about what you need. You'll have a fixed quote within 24 hours.</p>
+    <div class="row">
+      <a class="btn main" href="mailto:kumrpawan999@gmail.com?subject=Website%20project%20quote&body=Hi%20Pawan%2C%0A%0AMy%20website%3A%20%0AWhat%20I%20need%3A%20%0A">Email me for a quote</a>
+      <a class="btn wa" href="https://wa.me/917976192071?text=Hi%20Pawan%2C%20I%20saw%20your%20portfolio%20and%20need%20help%20with%20my%20website." target="_blank" rel="noopener">WhatsApp</a>
+      <button id="copy" type="button">Copy email</button>
+    </div>
+    <div id="msg" role="status"></div>
+  </div>
+</section>
+</main>
+</div>
+<a class="float" href="mailto:kumrpawan999@gmail.com?subject=Website%20project%20quote" aria-label="Email Pawan for a free quote">
+  <span>Get a free quote</span> ✉
+</a>
+<script>
+const EMAIL="kumrpawan999@gmail.com";
+function mail(t){return "mailto:"+EMAIL+"?subject="+encodeURIComponent("Quote: "+t)+"&body="+encodeURIComponent("Hi Pawan,\n\nI'm interested in \""+t+"\".\nMy website: \n\n")}
+
+const S={"E-commerce":["WooCommerce","Shopify","WordPress","OpenCart","Elementor Pro","ACF"],"Backend":["PHP","Laravel","REST APIs","MySQL","PostgreSQL"],"Frontend":["HTML5","CSS3","JavaScript","React","jQuery","Bootstrap","Responsive design"],"Integrations":["Payment gateways","Shipping integrations","Google Merchant Center","Google Analytics","AI chatbots and APIs"],"Performance":["Caching","Database optimization","Nginx and PHP-FPM","Server troubleshooting","SEO"],"Workflow":["Git and GitHub","Staging and deployment","Production maintenance"]};
+const tabs=document.getElementById("tabs"),pills=document.getElementById("pills");
+function showSkill(k){tabs.querySelectorAll("button").forEach(b=>b.setAttribute("aria-selected",b.dataset.k===k));pills.innerHTML=S[k].map(x=>`<span>${x}</span>`).join("")}
+tabs.innerHTML=Object.keys(S).map(k=>`<button type="button" role="tab" data-k="${k}" aria-selected="false">${k}</button>`).join("");
+tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(b)showSkill(b.dataset.k)});
+showSkill("E-commerce");
+
+const P=[
+ {n:"The IT Gear",k:"Gaming PC store",u:"https://theitgear.com",r:"Lead developer and site administrator",t:["E-commerce","Integrations","SEO and analytics","Laravel","Maintenance"],b:["Online store selling gaming PCs, components, peripherals and monitors.","Built a custom PC builder and a structured product variant system on WooCommerce.","Integrated the payment gateway and shipping provider, with a customized checkout flow.","Set up the Google Merchant Center feed, Analytics and conversion tracking.","Led the move to a Laravel platform and built an \"Ask AI\" shopping assistant."]},
+ {n:"Computer IT Mart",k:"Electronics store",u:"https://computeritmart.com",r:"Web developer",t:["E-commerce","Frontend","SEO and analytics","Maintenance"],b:["Store for gaming PCs, laptops, workstations, projectors and CCTV.","Store customization, product and category management, responsive design, SEO and ongoing maintenance."]},
+ {n:"Allway HPC",k:"B2B server company",u:"https://allwayhpc.com",r:"Web developer",t:["Frontend","Maintenance"],b:["Company website for an HPC server, workstation and storage company.","Development, frontend work and ongoing content management."]},
+ {n:"Trade High",k:"Business website",u:"https://tradehigh.co.in",r:"Web developer",t:["Frontend","Maintenance"],b:["Development, frontend build and ongoing administration."]},
+ {n:"Allway Groups",k:"Corporate website",u:"https://allwaygroups.com",r:"Web developer",t:["Frontend","Maintenance"],b:["Development, maintenance and content updates."]}
+];
+const T=["E-commerce","Maintenance","Frontend","SEO and analytics","Integrations","Laravel"];
+let cur=null;
+const cols=document.getElementById("cols"),list=document.getElementById("list");
+list.innerHTML=P.map((p,i)=>`<details data-t="${p.t.join("|")}"${i===0?" open":""}><summary>${p.n}<small>${p.k}</small></summary><div class="dbody"><p class="r">${p.r}</p><ul>${p.b.map(x=>`<li>${x}</li>`).join("")}</ul><a href="${p.u}" target="_blank" rel="noopener">Visit ${p.u.replace("https://","")}</a></div></details>`).join("");
+cols.innerHTML=T.map(t=>{const c=P.filter(p=>p.t.includes(t)).length;return `<button class="col" type="button" data-t="${t}" aria-pressed="false"><strong>${c}</strong><div class="b" data-h="${c/P.length*100}"></div><span>${t}</span></button>`}).join("");
+function apply(){cols.querySelectorAll(".col").forEach(b=>b.setAttribute("aria-pressed",b.dataset.t===cur));list.querySelectorAll("details").forEach(d=>d.hidden=!!cur&&!d.dataset.t.split("|").includes(cur))}
+cols.addEventListener("click",e=>{const b=e.target.closest(".col");if(!b)return;cur=cur===b.dataset.t?null:b.dataset.t;apply()});
+requestAnimationFrame(()=>requestAnimationFrame(()=>cols.querySelectorAll(".b").forEach(b=>b.style.height=(b.dataset.h*.7)+"%")));
+
+const SV=[
+ {h:"Website speed fix",p:"$150",d:"Slow or crashing WordPress or WooCommerce site: caching, slow queries, high CPU, bot traffic and server tuning."},
+ {h:"Checkout and payment fix",p:"$150",d:"Broken or failing checkout, Stripe, PayPal or other gateway setup, custom checkout fields and shipping rates."},
+ {h:"Google Merchant Center fix",p:"$120",d:"Product feed setup, disapproved products and account warnings, plus Analytics and conversion tracking."},
+ {h:"Hacked site cleanup or migration",p:"$120",d:"Remove malware and lock the site down, or move your site to a new host with no downtime."},
+ {h:"WooCommerce customization",p:"$200",d:"Product variants, product builders, custom checkout rules, deposits and shipping logic."},
+ {h:"Monthly care plan",p:"$79",sub:"/ month",d:"Updates, backups, uptime and security monitoring, plus up to 2 hours of small fixes and content changes."}
+];
+const NW=[
+ {h:"Business website",p:"$600",t:"7–10 days",d:"A fast, professional WordPress site that builds trust and that you can edit yourself.",f:["Up to 8 pages, custom design","Easy editing with Elementor","Speed, SEO and security setup","Contact forms and Google Analytics","30 days of free support"]},
+ {h:"WooCommerce store",p:"$1,200",t:"2–3 weeks",pop:1,d:"A complete online store that takes payments and ships orders from day one.",f:["Everything in the business website","Up to 50 products uploaded","Stripe or PayPal, shipping and taxes","Google Merchant Center and Analytics","30 days of free support"]},
+ {h:"Shopify store",p:"$900",t:"1–2 weeks",d:"A Shopify store set up and styled, ready to sell, with no server to manage.",f:["Theme setup and customization","Products, collections and payments","Shipping, taxes and store policies","30 days of free support"]},
+ {h:"Custom Laravel store or web app",p:"$3,000",t:"4–8 weeks",d:"For businesses that have outgrown plugins or need features of their own.",f:["Admin panel for products, orders and stock","Variants, custom pricing, configurator tools","Payment, shipping and API integrations","90 days of free support"]}
+];
+function card(s){return `<div class="card${s.pop?" pop":""}">${s.pop?`<span class="badge">Most popular</span>`:""}<h3>${s.h}</h3><div class="price"><small>From</small> ${s.p}${s.sub?` <small>${s.sub}</small>`:""}</div>${s.t?`<span class="tag">Delivery: ${s.t}</span>`:""}<p>${s.d}</p>${s.f?`<ul>${s.f.map(x=>`<li>${x}</li>`).join("")}</ul>`:""}<a class="btn wa" href="${mail(s.h)}">Get a quote</a></div>`}
+document.getElementById("svc").innerHTML=SV.map(card).join("");
+document.getElementById("svc-new").innerHTML=NW.map(card).join("");
+
+document.getElementById("copy").onclick=async()=>{const m=document.getElementById("msg");try{await navigator.clipboard.writeText(EMAIL);m.textContent="Copied "+EMAIL}catch(e){m.textContent="Copy failed. Write to "+EMAIL}};
+
+document.documentElement.classList.add("js");
+(function(){
+ const rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+ const els=document.querySelectorAll("main section, .feat .card, .svc .card, .steps .card, #list details, .stats div");
+ els.forEach(e=>e.classList.add("rv"));
+ document.querySelectorAll(".feat,.svc,.stats,.steps").forEach(g=>[...g.children].forEach((c,i)=>c.style.transitionDelay=(i%3)*90+"ms"));
+ if(!("IntersectionObserver" in window)||rm){els.forEach(e=>e.classList.add("in"))}
+ else{const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}}),{threshold:.12,rootMargin:"0px 0px -40px 0px"});els.forEach(e=>io.observe(e))}
+ document.querySelectorAll(".stats strong[data-n]").forEach(el=>{if(rm)return;const n=+el.dataset.n;let i=0;el.textContent="0";const t=setInterval(()=>{i++;el.textContent=i;if(i>=n)clearInterval(t)},Math.max(40,700/n))});
+ const role=document.querySelector(".role"),words=["WordPress","WooCommerce","Shopify","Laravel","E-commerce"];
+ if(!rm&&role){let k=0;role.setAttribute("aria-label",role.textContent);role.innerHTML='<span class="rot">WordPress</span> developer';
+  setInterval(()=>{k=(k+1)%words.length;const sp=role.querySelector(".rot");sp.textContent=words[k];sp.style.animation="none";sp.offsetWidth;sp.style.animation=""},2200)}
+ const bar=document.getElementById("bar"),links=[...document.querySelectorAll("nav a")];
+ addEventListener("scroll",()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%";
+  let c="";document.querySelectorAll("main section").forEach(sec=>{if(sec.getBoundingClientRect().top<200)c=sec.id});
+  links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+c))},{passive:true});
+})();
+</script>
+</body>
+</html>
